@@ -73,3 +73,8 @@ and per-day allowances.
 ## License
 
 MIT — see `LICENSE`.
+
+
+## Live proof
+
+A live run paid CoinGecko via x402 on Base and produced a Router brief. Demo transaction: https://basescan.org/tx/0x231bd3d7448f3b3a3950bceae44f482306b128f46bd0de957e3fe50b8e330001
